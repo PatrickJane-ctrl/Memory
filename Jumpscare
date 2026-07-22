@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<title>İlginç Bilgi</title>
+<script>
+setTimeout(() => {
+  window.location.href = "https://www.youtube.com/results?search_query=jumpscare";
+}, 1500);
+</script>
+</head>
+<body style="font-family:Arial;text-align:center;margin-top:100px;">
+<h1>🎉 Tebrikler!</h1>
+<p>Sana özel bir içerik hazırlanıyor...</p>
+<p>Lütfen bekleyin...</p>
+</body>
+</html>
